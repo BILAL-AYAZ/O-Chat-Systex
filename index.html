@@ -1,0 +1,148 @@
+<!--<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>O-Chat By Systex</title>
+    <script defer src="http://localhost:3000/socket.io/socket.io.js"></script>
+    <script defer src="logic/javascriptfol/client.js"></script>
+    <link rel="stylesheet" href="logic/css/style.css">
+    <!-<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.css"
+        integrity="sha512-x9WwyMYBnlXMNQ6kQ/Lyzu1NqIhLQKL5Oq6xByfXuRj7s9CskyCbLv/1IjqzJmXwFXWr0ov6jBV7Qbc0hh9nHg=="
+        crossorigin="anonymous" referrerpolicy="no-referrer">   ->
+</head>
+
+<body>
+    <div class="sign-in"><input type="text" name="" id="user-name" placeholder="Enter Your Name And Pess Enter"></div>
+    <div class="blur"></div>
+    <div class="all">
+        <nav>
+            <img src="logic/my what icon-dark blue.jpg" alt="" class="logo">
+            <h2>Welcome To Only-Chat Web Application By Systex W|D</h2>
+        </nav>
+        <div class="container">
+        </div>
+        <div class="send">
+            <form action="#" id="send-container">
+                <input type="text" name="message-inp" id="messageinp" placeholder="Write Message Here">
+                <button class="btn" type="submit"><b>SEND</b></button>
+            </form>
+        </div>
+    </div>
+</body>
+
+
+</html>-->
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+  <title>O-Chat By Systex</title>
+  <!--<script defer src="http://localhost:3000/socket.io/socket.io.js"></script>-->
+  <!-- <script defer src="logic/javascriptfol/client.js"></script>-->
+  <link rel="stylesheet" href="logic/css/style.css" />
+  <!--<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+    crossorigin="anonymous" referrerpolicy="no-referrer" />-->
+</head>
+
+<body>
+  <div class="setting hide">
+    <h1 style="width: 100%; margin:0 25px 5px; color: black;"><i class="fa-solid fa-arrow-left" aria-hidden="true"></i>
+      Setting</h1>
+    <div class="options">
+      <div class="color">
+        <h5>Background Color</h5>
+        <span class="red color" style="background-color: red;" id="red">Red</span>
+        <span class="blue color" style="background-color: skyblue; color: black;" id="skyblue">Blue</span>
+        <span class="yellow color" style="background-color: yellow; color: black;" id="yellow">Yellow</span>
+        <span class="green color" style="background-color: black;" id="black">Black</span>
+        <span class="purple color" style="background-color: blueviolet;" id="blueviolet">Purple</span>
+        <span class="darkblue color" style="background-color: darkblue;" id="darkblue">Dark Blue</span>
+        <span class="darkyellow color" style="background-color: goldenrod;" id="goldenrod">Dark Yellow</span>
+        <span class="darkgreen color" style="background-color: darkgreen;" id="darkgreen">Dark Green</span>
+        <span class="darkpurple color" style="background-color: purple;" id="purple">Dark Purple</span>
+        <span class="white color" style="background-color: white; color: black;" id="white">White</span>
+        <span class="black color" style="background-color: lightgreen; color: black;" id="lightgreen">Light Green</span>
+        <span class="khakhi color" style="background-color: khaki; color: black;" id="khaki">Kakhi</span>
+        <span class="gray color" style="background-color: grey;" id="grey">Grey</span>
+        <span class="lightbrown color" style="background-color: burlywood; color: black;" id="burlywood">Light
+          Brown</span>
+        <span class="orange color" style="background-color: orange;" id="orange">Oarnge</span>
+        <span class="gold color" style="background-color: gold; color: black;" id="gold">Golden</span>
+        <span class="teal color" style="background-color: teal;" id="teal">Teal</span>
+        <span class="silver color" style="background-color: silver; color: black;" id="silver">Silver</span>
+      </div>
+      <div class="image">
+        <h5 style="width: 100%; color: black;">Background Image</h5>
+        <span style="background-image: url(./logic/css/hacker-png.jpg);" class="img" id="hacker"></span>
+        <span style="background-image: url(./logic/css/scenery\ 1.jpg);" class="img" id="lake"></span>
+        <span style="background-image: url(./logic/css/BMW.jpeg);" class="img" id="mountain"></span>
+        <span style="background-image: url(./logic/css/86.jpeg);" class="img" id="chawal"></span>
+        <span style="background-image: url(./logic/css/galaxy.png);" class="img" id="galaxy"></span>
+        <span style="background-image: url(./logic/css/my\ what\ icon-dark\ blue.jpg);" class="img" id="shop"></span>
+        <span style="background-image: url(./logic/css/Movies\ &\ TV\ 10-Oct-26\ 18_04_56.png);" id="bmw"
+          class="img"></span>
+      </div>
+    </div>
+  </div>
+  <!-- Splash / Intro Banner -->
+  <div class="advertising ">
+    <p>Only-Chat By Systex Technology</p>
+  </div>
+
+  <!-- Name Prompt Modal -->
+  <div class="sign-in hide" id="signInModal">
+    <div class="sign-in-card">
+      <h2>Enter Your Name</h2>
+      <h4>Type your name and press Enter to Join the chat</h4>
+      <input type="text" name="ids" id="user-name" placeholder="Enter Your Name And Press Enter" autocomplete="off"
+        enterkeyhint="send" />
+    </div>
+  </div>
+  <!-- Main Chat Screen -->
+  <div class="all hide" id="chatApp">
+    <nav class="topbar">
+      <div class="brand">
+        <img src="./logic/css/my what icon-dark blue.jpg" alt="logo" class="logo" />
+        <h2>Welcome To <span class="brand-accent">O-Chat</span> Web Application By Systex W/D</h2>
+        <p id="setting-p"><i class="fa-solid fa-gear" aria-hidden="true" style="margin-right: 8px;"></i>SETTINGS</p>
+    </nav>
+
+    <main class="container" id="messageContainer" aria-live="polite"><!--
+      <div class="message right">vhucghfm gjhvgck\hukhfgjyflutkxfmh,gjvh.liyukcfxhmsgm</div>
+      <div class="message left">vhucghfm gjhvgck\hukhfgjdfffffffffffffffffffffftyflutkxfmh,gjvh.liyukcfxhmsgm</div>
+      <div class="message right">vhucghfm gjhvgck\hukhfgjyflutkxfmh,gjvh.liyukcfxhmsgm</div>
+      <div class="message left">vhucghfm gjhvgck\hukhfgjdfffffffffffffffffffffftyflutkxfmh,gjvh.liyukcfxhmsgm</div>
+      <div class="message right">vhucghfm gjhvgck\hukhfgjyflutkxfmh,gjvh.liyukcfxhmsgm</div>
+      <div class="message left">vhucghfm gjhvgck\hukhfgjdfffffffffffffffffffffftyflutkxfmh,gjvh.liyukcfxhmsgm</div>
+      <div class="message right">vhucghfm gjhvgck\hukhfgjyflutkxfmh,gjvh.liyukcfxhmsgm</div>
+      <div class="message left">vhucghfm gjhvgck\hukhfgjdfffffffffffffffffffffftyflutkxfmh,gjvh.liyukcfxhmsgm</div>
+      <div class="message right">vhucghfm gjhvgck\hukhfgjyflutkxfmh,gjvh.liyukcfxhmsgm</div>
+      <div class="message left">vhucghfm gjhvgck\hukhfgjdfffffffffffffffffffffftyflutkxfmh,gjvh.liyukcfxhmsgm</div>
+      <div class="message right">vhucghfm gjhvgck\hukhfgjyflutkxfmh,gjvh.liyukcfxhmsgm</div>
+      <div class="message left">vhucghfm gjhvgck\hukhfgjdfffffffffffffffffffffftyflutkxfmh,gjvh.liyukcfxhmsgm</div>
+      <div class="message right">vhucghfm gjhvgck\hukhfgjyflutkxfmh,gjvh.liyukcfxhmsgm</div>
+      <div class="message left">vhucghfm gjhvgck\hukhfgjdfffffffffffffffffffffftyflutkxfmh,gjvh.liyukcfxhmsgm</div>
+      <div class="message right">vhucghfm gjhvgck\hukhfgjyflutkxfmh,gjvh.liyukcfxhmsgm</div>
+      <div class="message left">vhucghfm gjhvgck\hukhfgjdfffffffffffffffffffffftyflutkxfmh,gjvh.liyukcfxhmsgm</div>-->
+    </main>
+
+    <footer class="send">
+      <form action="#" id="send-container">
+        <input type="text" name="message-inp" id="messageInp" placeholder="Write Message Here" autocomplete="off"
+          enterkeyhint="send" />
+        <button class="btn" type="submit" aria-label="Send message">
+          <i class="fa-solid fa-paper-plane" aria-hidden="true"></i>
+          <span>SEND</span>
+        </button>
+      </form>
+    </footer>
+  </div>
+  <script src="./logic/javascriptfol/setting.js"></script>
+</body>
+
+</html>

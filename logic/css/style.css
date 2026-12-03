@@ -1,0 +1,608 @@
+/*body {
+    padding: 0;
+    margin: 0;
+    height: 100vh;
+    /*background-image: linear-gradient( rgb(161, 144, 144),rgb(161, 144, 144),rgb(162, 144, 143.5),white,white);
+    /*background-image: linear-gradient(rgb(233, 239, 229), rgb(233, 239, 229), rgb(30, 33, 31));
+    background-image: url('./hacker-png.jpg');
+    color: white;
+}
+body img{
+    height: 600px;
+    width: 1040px;
+}
+h2 {
+    margin-top: 12px;
+    font-size: 30px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    text-align: center;
+}
+
+.logo {
+    transform: rotate(15deg);
+    display: block;
+    margin: auto;
+    height: 50px;
+    width: 50px;
+}
+
+.container {
+    border-radius: 15px;
+    border: 3px solid rgb(7, 249, 192);
+    max-width: 955px;
+    padding: 33px;
+    overflow-y: auto;
+    margin: auto;
+    height: 50vh;
+    margin-bottom: 23px;
+    margin-top: 5px;
+}
+
+.message {
+    font-size: 1.8rem;
+    width: 50%;
+    padding: 10px;
+    margin: 17px 12px;
+    border: 2px solid black;
+    border-radius: 7.65px;
+}
+
+.right {
+    background-color: rgb(186, 234, 246);
+    float: right;
+    clear: both;
+    color: black;
+}
+
+.left {
+    color: #ffff;
+    background-color: rgb(92, 121, 128);
+    float: left;
+    clear: both;
+}
+
+#send-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: auto;
+    text-align: center;
+    max-width: 985px;
+    width: 100%;
+}
+
+#messageInp {
+    padding: 10px;
+    font-size: 1.6rem;
+    width: 80%;
+    border: 1.759px solid black;
+    border-radius: 3.89px;
+    height: 34px;
+}
+
+.btn {
+    background-color: orange;
+    width: 9%;
+    cursor: pointer;
+    border: 1.3px solid black;
+    border-radius: 4.2px;
+    height: 3.4rem;
+    margin-left: 10px;
+}
+
+.btn:hover {
+    color: white;
+    background-color: red;
+    font-size: 1.09rem;
+    font-weight: 650;
+}
+
+.blur {
+    position: fixed;
+    left: 0;
+    top: 0;
+    height: 100vh;
+    width: 100vw;
+    backdrop-filter: blur(6PX);
+    -webkit-backdrop-filter: blur(10px);
+    z-index: 1;
+}
+
+.all {
+    z-index: 10;
+}
+
+.sign-in {
+    z-index: 100;
+    position: absolute;
+    left: 400px;
+    top: 250px;
+}
+
+.sign-in input {
+    font-size: 1.9rem;
+    height: 2.8rem;
+    width: 30rem;
+    border-radius: 7px;
+    border: none;
+    padding: 1.3rem;
+}
+
+.advertising {
+    background-color: black;
+    height: 100vh;
+    width: 100vw;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    display: flex;
+    font-size: 3rem;
+    font-weight: 1000;
+    color: white;
+}
+
+.advertising p {
+    animation: advertising 2.8s ease-in 0s 1 normal;
+}
+
+@keyframes advertising {
+    1000% {
+        opacity: 1;
+    }
+
+    /*25% {
+        opacity: 1;
+    }
+
+    50% {
+        opacity: 1;
+    }
+
+    75% {
+        opacity: 1;
+    }
+
+    0% {
+        opacity: 0;
+        display: none;
+    }
+}
+
+@media (max-width:750px) {
+    .message {
+        width: 70%;
+        margin-left: 0px;
+        margin-right: 0px;
+    }
+
+    .sign-in input {
+        font-size: 1.2rem;
+        width: 10rem;
+        margin-left: -350px;
+    }
+
+    body {
+        height: 750px;
+    }
+}
+
+@media(max-width:450px) {
+    .container {
+        width: 270px;
+    }
+
+    body {
+        height: 950px;
+    }
+
+    #messageInp {
+        width: 60%;
+    }
+
+    .btn {
+        width: 15%;
+    }
+    h2{
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        align-items: center;
+        text-align: center
+    }
+    .sign-in input{
+        width: 15rem;
+        margin-top: 120px;
+    }
+}
+h4{
+    font-size: 1.5rem;
+    font-weight: 1000;
+}
+.hide {
+    display: none;
+}*/
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+:root {
+  --bg-dark: #0f172a;
+  --bg-panel: #1e293b;
+  --accent: #0ea5e9;
+  --accent-hover: #0284c7;
+  --msg-left: #1e293b;
+  --msg-right: #0369a1;
+  --text-main: #f8fafc;
+  --text-muted: #94a3b8;
+  --border: rgba(255, 255, 255, 0.1);
+}
+
+html,
+body {
+  height: 100dvh;
+  width: 100%;
+  background-image: url(./hacker-png.jpg);
+  background-color: var(--bg-dark);
+  color: var(--text-main);
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  overflow: hidden;
+  -webkit-tap-highlight-color: transparent;
+}
+
+.hide {
+  display: none !important;
+}
+
+/* Splash Screen */
+.advertising {
+  height: 100dvh;
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+  text-align: center;
+  background: radial-gradient(circle at top, #1e293b, #090d16);
+}
+
+.advertising p {
+  font-size: clamp(1.25rem, 4vw, 2rem);
+  font-weight: 700;
+  letter-spacing: 0.5px;
+}
+
+/* Sign-In Overlay */
+.sign-in {
+  position: fixed;
+  inset: 0;
+  z-index: 50;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 16px;
+  background: rgba(15, 23, 42, 0.85);
+  backdrop-filter: blur(8px);
+}
+
+.sign-in-card {
+  width: 100%;
+  max-width: 420px;
+  background: var(--bg-panel);
+  border: 1px solid var(--border);
+  border-radius: 16px;
+  padding: 24px 20px;
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.45);
+}
+
+.sign-in-card h2 {
+  font-size: 1.3rem;
+  margin-bottom: 6px;
+}
+
+.sign-in-card p {
+  font-size: 0.9rem;
+  color: var(--text-muted);
+  margin-bottom: 16px;
+}
+
+#user-name {
+  width: 100%;
+  font-size: 16px;
+  /* Prevents mobile auto-zoom */
+  padding: 12px 14px;
+  border-radius: 10px;
+  border: 1px solid var(--border);
+  background: var(--bg-dark);
+  color: var(--text-main);
+  outline: none;
+}
+
+#user-name:focus {
+  border-color: var(--accent);
+}
+
+/* Main Chat Layout */
+.all {
+  height: 100dvh;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+}
+
+.topbar {
+  flex-shrink: 0;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 10px 14px;
+  background: var(--bg-panel);
+  border-bottom: 1px solid var(--border);
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  min-width: 0;
+}
+
+.logo {
+  width: 38px;
+  height: 38px;
+  border-radius: 50%;
+  object-fit: cover;
+  flex-shrink: 0;
+}
+
+.topbar h2 {
+  font-size: clamp(0.85rem, 2.5vw, 1.05rem);
+  font-weight: 600;
+  line-height: 1.25;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.topbar h2 span {
+  color: var(--accent);
+}
+
+/* Messages Container */
+.container {
+  flex: 1 1 auto;
+  overflow-y: auto;
+  -webkit-overflow-scrolling: touch;
+  padding: 14px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.message {
+  max-width: min(82%, 520px);
+  padding: 10px 14px;
+  border-radius: 14px;
+  font-size: 0.95rem;
+  line-height: 1.4;
+  word-wrap: break-word;
+  overflow-wrap: anywhere;
+}
+
+.message.left {
+  align-self: flex-start;
+  background: var(--msg-left);
+  border: 1px solid var(--border);
+  border-bottom-left-radius: 4px;
+}
+
+.message.right {
+  align-self: flex-end;
+  background: var(--msg-right);
+  border-bottom-right-radius: 4px;
+}
+
+.message.center {
+  align-self: center;
+  /*background: rgba(255, 255, 255, 0.08);
+  color: var(--text-muted);*/
+  background-color: black;
+  color: white;
+  font-size: 0.8rem;
+  padding: 5px 12px;
+  border-radius: 999px;
+}
+
+/* Bottom Message Input Bar */
+.send {
+  flex-shrink: 0;
+  padding: 10px 12px calc(10px + env(safe-area-inset-bottom));
+  background: var(--bg-panel);
+  border-top: 1px solid var(--border);
+}
+
+#send-container {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  max-width: 960px;
+  margin: 0 auto;
+}
+
+#messageInp {
+  flex: 1;
+  min-width: 0;
+  font-size: 16px;
+  /* Prevents mobile auto-zoom */
+  padding: 11px 14px;
+  border-radius: 999px;
+  border: 1px solid var(--border);
+  background: var(--bg-dark);
+  color: var(--text-main);
+  outline: none;
+}
+.none{
+  background-image: none !important;
+}
+
+#messageInp:focus {
+  border-color: var(--accent);
+}
+
+.btn {
+  flex-shrink: 0;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  height: 44px;
+  min-width: 44px;
+  padding: 0 16px;
+  border: none;
+  border-radius: 999px;
+  background-color: red;
+  color: #fff;
+  font-weight: 600;
+  font-size: 0.9rem;
+  cursor: pointer;
+}
+
+.btn:hover {
+  background: var(--accent);
+}
+
+#setting-p {
+  position: absolute;
+  left: 1130px;
+  top: 22px;
+  padding-bottom: 3px;
+  border-bottom: 1.8px solid skyblue;
+}
+#setting-p:hover{
+  margin-top: -10px;
+  background-color: aliceblue;
+  padding: 5px;
+  cursor: pointer;
+  color: black;
+  border-radius: 5px;
+  font-weight: 700;
+}
+.color span {
+  display: flex;
+  height: 65px;
+  width: 65px;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  font-weight: 700;
+  font-size: 0.85rem;
+  cursor: pointer;
+}
+.color {
+  margin-left: 15px;
+  height: 550px;
+  width: 250px;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+}
+.color h5 {
+  width: 100%;
+  margin-left: 40px;
+  color: black  ;
+}
+
+.options {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-evenly;
+  text-align: center;
+  width: 50vw;
+}
+
+.image {
+  margin-left: 15px;
+  height: 550px;
+  width: 250px;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+}
+
+.image span {
+  display: flex;
+  height: 100px;
+  width: 100px;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  font-weight: 700;
+  font-size: 0.85rem;
+  cursor: pointer;
+  object-fit: cover;
+  background-size: cover;
+  margin-left: 3px;
+  margin-right: 3px;
+}
+#bmw{
+  width: 100%;
+}
+.setting{
+  height: 100vh;
+  width: 100vw;
+  background-color: white;
+}
+
+.hacker{
+  background-image: url(./hacker-png.jpg);
+}
+.lake{
+  background: url(./scenery\ 1.jpg);
+}
+.mountain{
+background: url(./BMW.jpeg)
+}
+.chawal{
+background: url(./86.jpeg)
+}
+.galaxy{
+  background: url(./galaxy.png)
+}
+.shop{
+background: url(./my\ what\ icon-dark\ blue.jpg)
+}
+.bmw{
+  background: url(./Movies\ &\ TV\ 10-Oct-26\ 18_04_56.png)
+}
+.setting h1{
+  border: 2.5px solid var(--accent);
+  cursor: pointer;
+  display: inline;
+  padding: 5px;
+  margin-top: 7px;
+}
+@media (max-width: 480px) {
+  .btn span {
+    display: none;
+    /* Icon-only button on small phones for extra input space */
+  }
+
+  .btn {
+    padding: 0 14px;
+  }
+  #setting-p{
+    position: absolute;
+    top: 28.5px;
+    left: 260px;
+  }
+  body{
+    overflow:visible;
+  }
+}
